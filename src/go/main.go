@@ -424,7 +424,7 @@ func parseCertificateWrapper() js.Func {
 						case permissions:
 							certificate.permissions = value
 						case alternateMrn:
-							certificate.mrn = value
+							certificate.alternateMrn = value
 						case url:
 							certificate.url = value
 						}
