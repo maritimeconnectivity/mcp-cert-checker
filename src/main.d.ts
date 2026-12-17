@@ -43,3 +43,5 @@ declare function verifyOcsp(cert: string, intermediateCert: string): Promise<str
 declare function verifyCrl(cert: string, intermediateCert: string): Promise<string>;
 
 declare function parseCertificate(cert: string): Promise<Certificate>;
+
+declare module "*.css";

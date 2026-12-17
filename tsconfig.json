@@ -5,7 +5,8 @@
     "module": "ES2022",
     "target": "ES2022",
     "allowJs": true,
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
+    "strict": false,
     "lib": [
       "ES2022",
       "dom"

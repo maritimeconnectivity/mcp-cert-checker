@@ -81,7 +81,7 @@ Cryptography. A pop-up warns you if the certificate does not use:
 
 ### Requirements
 
-- [Node.js](https://nodejs.org/) 22 or later, with npm 10.9 or later
+- [Node.js](https://nodejs.org/) 22.15 or later, with npm 10.9 or later
 - [Go](https://go.dev/) 1.26 or later
 
 ### Steps
